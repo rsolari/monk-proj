@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Amarillo",
-  description: "Next.js app with Supabase authentication",
+  title: "Amarillo Billing",
+  description: "Invoice creation and customer payment portal",
 };
 
 export default function RootLayout({
